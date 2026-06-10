@@ -58,7 +58,7 @@ def update_quantity(inventory_list):
             found_pro = pro
             break
     if not found_pro:
-        print(f"Không tìm thấy mã {found_pro['name']} trong kho!!! ")
+        print("Không tìm thấy sản phẩm trong kho")
         return
     
     while True:
